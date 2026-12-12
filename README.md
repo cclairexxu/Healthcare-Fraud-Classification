@@ -12,7 +12,7 @@ The project also includes an interactive Streamlit app where users enter claim i
 ## Files
 - [healthcare_fraud_main_code.ipynb](healthcare_fraud_main_code.ipynb) – Jupyter notebook with the main code for the analysis and the results.
 
-- [app.py](app.py) – Python code that runs the Streamlit app. Requires the dataset and requirements.txt below.
+- [app.py](app.py) – Python code that runs the Streamlit app. Requires the dataset and `requirements.txt` below.
 
 - [healthcare_fraud_detection.csv](healthcare_fraud_detection.csv) – Dataset from the [Healthcare Fraud Detection Dataset on Kaggle](https://www.kaggle.com/datasets/esseasd/healthcare-fraud-detection-dataset), with 18,764 claims and 20 variables.
 
