@@ -14,5 +14,9 @@ The project also includes an interactive Streamlit app where users enter claim i
 
 - [healthcare_fraud_qr.png](healthcare_fraud_qr.png) — QR code that opens the Streamlit app.
 
+## Live Application
+
+- [Healthcare Fraud Detection App](https://healthcare-fraud-app-dh3n7btbauxu9ehklczy8s.streamlit.app/) – Explore the healthcare fraud detection analysis through the live Streamlit app.
+
 ## Additional Files
 - [requirements.txt](requirements.txt) — Python packages the app needs. Install them with `pip install -r requirements.txt`, then run `streamlit run app.py`.
