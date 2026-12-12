@@ -7,7 +7,7 @@ The project also includes an interactive Streamlit app where users enter claim i
 
 ## Live Application
 
-- [Healthcare Fraud Detection App](https://healthcare-fraud-app-dh3n7btbauxu9ehklczy8s.streamlit.app/) – Explore the healthcare fraud detection analysis through the live Streamlit app.
+- [Healthcare Fraud Detection App](https://healthcare-fraud-app-dh3n7btbauxu9ehklczy8s.streamlit.app/) – Interact with the healthcare fraud detection analysis through the live Streamlit app.
 
 ## Files
 - [healthcare_fraud_main_code.ipynb](healthcare_fraud_main_code.ipynb) – Jupyter notebook with the main code for the analysis and the results.
