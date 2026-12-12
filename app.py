@@ -164,8 +164,6 @@ if st.button("Predict Fraud"):
     else:
         st.success(f"Not flagged as fraud ({chance:.0%} probability)")
 
-    st.caption("For class project demonstration only.")
-
 # Show the most important factors used by the model
 st.header("Important Factors in Fraud Prediction")
 
