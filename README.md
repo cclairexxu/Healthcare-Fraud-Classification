@@ -6,7 +6,7 @@ Compared four classification models on 18,764 healthcare insurance claims from t
 The project also includes an interactive Streamlit app where users enter claim information and get a fraud prediction with an estimated probability, along with a bar chart of the five most important variables. The app uses a Decision Tree trained without `Claim_Status` and `Approved_Amount`, since those may not be known when a claim is first submitted. It is not intended for real fraud detection.
 
 ## Files
-- [healthcare_fraud_main_code.ipynb](healthcare_fraud_main_code.ipynb) – Jupyter notebook with the main code for the analysis.
+- [healthcare_fraud_main_code.ipynb](healthcare_fraud_main_code.ipynb) – Jupyter notebook with the main code for the analysis and the results.
 
 - [app.py](app.py) – Python code that runs the Streamlit app. Requires the dataset and requirements.txt below.
 
