@@ -11,6 +11,6 @@ Compared four classification models on 18,764 healthcare insurance claims from t
 - [healthcare_fraud_detection.csv](healthcare_fraud_detection.csv) – Dataset from the [Healthcare Fraud Detection Dataset on Kaggle](https://www.kaggle.com/datasets/esseasd/healthcare-fraud-detection-dataset), with 18,764 claims and 20 variables.
 
 - [healthcare_fraud_qr.png](healthcare_fraud_qr.png) — QR code that opens the Streamlit app.
-- 
+
 ## Additional Files
 - [requirements.txt](requirements.txt) — Python packages the app needs. Install them with `pip install -r requirements.txt`, then run `streamlit run app.py`.
